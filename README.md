@@ -24,19 +24,21 @@ class Arnat:
 
 | Course | Description | Link |
 |:--------|:------------|:------|
-| 🌐 **CP352005** — Computer Networks | แฟ้มสะสมผมงานรายวิชา CP352005 Computer Networks | [![Colab](https://img.shields.io/badge/Open%20in%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)](https://colab.research.google.com/drive/1LejAsk21cFEeR2aX21q2Kdi0U28EWkbU?usp=sharing) |
-| 💻 **CP352301** — Script Programming | แฟ้มสะสมผมงานรายวิชา CP352301 Script Programming | [![Colab](https://img.shields.io/badge/Open%20in%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)](https://colab.research.google.com/drive/1ZrGB6YFN5TJCQaxb0mI-wyHpmeHfSzTt?usp=sharing) |
+| 🌐 **CP352005** — Computer Networks | แฟ้มสะสมผลงานรายวิชา CP352005 Computer Networks | [![Colab](https://img.shields.io/badge/Open%20in%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)](https://colab.research.google.com/drive/1LejAsk21cFEeR2aX21q2Kdi0U28EWkbU?usp=sharing) |
+| 💻 **CP352301** — Script Programming | แฟ้มสะสมผลงานรายวิชา CP352301 Script Programming | [![Colab](https://img.shields.io/badge/Open%20in%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)](https://colab.research.google.com/drive/1ZrGB6YFN5TJCQaxb0mI-wyHpmeHfSzTt?usp=sharing) |
 
 ---
 
-### 🚀 Projects
+### 🚀 Projects & Labs
 
-| Project | Description | Stack |
+| Project / Repository | Description | Stack |
 |:--------|:------------|:------|
-| 📝 **[Auto-OMR](https://github.com/Arnat-Aree/OMR-Project)** | ระบบสแกนตรวจกระดาษคำตอบอัตโนมัติ | `Python` `OpenCV` `NumPy` |
+| 📝 **[Auto-OMR](https://github.com/Arnat-Aree/OMR-Project)** | ระบบสแกนตรวจกระดาษคำตอบอัตโนมัติ | `Python` `OpenCV` |
+| 🌐 **[Network-Lab](https://github.com/Arnat-Aree/network-lab)** | รวมงานแลปเครือข่าย Enterprise-grade (OSPF, NAT, IP SLA) | `Networking` `Packet Tracer` |
+| 🏢 **[Network-Pj](https://github.com/Arnat-Aree/network-pj)** | โปรเจกต์ออกแบบและตั้งค่าสถาปัตยกรรมเครือข่าย | `Networking` `Infrastructure` |
 | 🧠 **[Brain-Net](https://github.com/Arnat-Aree/Brain-Net)** | Mind-to-Mind network architecture design | `Networking` |
 | 📈 **[Crypto Tracker](https://github.com/Arnat-Aree/Crypto_Price_Tracker)** | Real-time crypto price tracking script | `Python` `API` |
-| 🎬 **[Movie Registration](https://github.com/WillingAonon/New-movie-registration)** | Full-stack web app จัดการข้อมูลหนัง | `Flask` `JS` |
+| 🎬 **[Movie Registration](https://github.com/WillingAonon/New-movie-registration)** | Full-stack web app จัดการข้อมูลหนัง | `Flask` `Docker` |
 
 ---
 
